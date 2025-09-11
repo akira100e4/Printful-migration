@@ -1,0 +1,79 @@
+2025-09-04 22:06:07 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-04 22:06:15 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-04 22:06:31 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-04 22:07:34 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-04 22:08:12 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-04 22:08:55 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-04 22:08:55 | INFO     | src.providers.printful.file_library | File Library disabilitata - usando URL diretti
+2025-09-04 22:08:55 | ERROR    | src.providers.printful.api_client | ❌ Verifica connessione API fallita: Printful API Error 401: {'reason': 'Unauthorized', 'message': 'The access token provided is invalid.'}
+2025-09-04 22:08:55 | ERROR    | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x108899f30>
+2025-09-04 22:08:55 | ERROR    | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x10887fc40>, 385260.923831208)])']
+connector: <aiohttp.connector.TCPConnector object at 0x10889a1a0>
+2025-09-04 22:14:57 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-04 22:14:57 | INFO     | src.providers.printful.file_library | File Library disabilitata - usando URL diretti
+2025-09-04 22:14:57 | ERROR    | src.providers.printful.api_client | ❌ Verifica connessione API fallita: Printful API Error 403: {'reason': 403, 'message': 'This endpoint requires any of the following scopes granted: stores_list/read!'}
+2025-09-04 22:14:57 | ERROR    | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x10ab11ed0>
+2025-09-04 22:14:57 | ERROR    | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x10aaf7c40>, 385622.892102833)])']
+connector: <aiohttp.connector.TCPConnector object at 0x10ab12140>
+2025-09-05 09:04:52 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-05 09:04:52 | INFO     | src.providers.printful.file_library | File Library disabilitata - usando URL diretti
+2025-09-05 09:04:53 | ERROR    | src.providers.printful.api_client | ❌ Verifica connessione API fallita: Printful API Error 404: {'reason': 'NotFound', 'message': 'Page not found.'}
+2025-09-05 09:04:53 | ERROR    | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x107231600>
+2025-09-05 09:04:53 | ERROR    | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x1072c3d00>, 386584.4427245)])']
+connector: <aiohttp.connector.TCPConnector object at 0x107231390>
+2025-09-05 09:11:41 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-05 09:11:41 | INFO     | src.providers.printful.file_library | File Library disabilitata - usando URL diretti
+2025-09-05 09:11:41 | INFO     | src.providers.printful.api_client | ✅ Connessione API Printful verificata
+2025-09-05 09:11:41 | INFO     | src.providers.printful.catalog | Refreshing catalog cache...
+2025-09-05 09:11:41 | INFO     | src.providers.printful.catalog | Refreshing tshirt (catalog ID: 71)
+2025-09-05 09:11:41 | INFO     | src.providers.printful.catalog | Fetching catalog product 71 from API
+2025-09-05 09:11:42 | ERROR    | src.providers.printful.catalog | Error fetching catalog product 71: Printful API Error 404: {'reason': 'NotFound', 'message': 'Page not found.'}
+2025-09-05 09:11:42 | ERROR    | src.providers.printful.catalog | Errore refresh tshirt: Printful API Error 404: {'reason': 'NotFound', 'message': 'Page not found.'}
+2025-09-05 09:11:42 | INFO     | src.providers.printful.catalog | Refreshing hoodie (catalog ID: 146)
+2025-09-05 09:11:42 | INFO     | src.providers.printful.catalog | Fetching catalog product 146 from API
+2025-09-05 09:11:42 | ERROR    | src.providers.printful.catalog | Error fetching catalog product 146: Printful API Error 404: {'reason': 'NotFound', 'message': 'Page not found.'}
+2025-09-05 09:11:42 | ERROR    | src.providers.printful.catalog | Errore refresh hoodie: Printful API Error 404: {'reason': 'NotFound', 'message': 'Page not found.'}
+2025-09-05 09:11:42 | INFO     | src.providers.printful.catalog | Refreshing hat (catalog ID: 206)
+2025-09-05 09:11:42 | INFO     | src.providers.printful.catalog | Fetching catalog product 206 from API
+2025-09-05 09:11:42 | ERROR    | src.providers.printful.catalog | Error fetching catalog product 206: Printful API Error 404: {'reason': 'NotFound', 'message': 'Page not found.'}
+2025-09-05 09:11:42 | ERROR    | src.providers.printful.catalog | Errore refresh hat: Printful API Error 404: {'reason': 'NotFound', 'message': 'Page not found.'}
+2025-09-05 09:11:42 | INFO     | src.providers.printful.catalog | Cache salvata su disco: data/cache/catalog_variants.json
+2025-09-05 09:11:42 | INFO     | src.providers.printful.catalog | Cache refresh completato: 0/3 tipi aggiornati
+2025-09-05 09:11:42 | ERROR    | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x1087cd600>
+2025-09-05 09:11:42 | ERROR    | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x10885fd00>, 386994.141462333)])']
+connector: <aiohttp.connector.TCPConnector object at 0x1087cd390>
+2025-09-05 09:47:56 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-05 09:48:23 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-05 09:48:23 | INFO     | src.providers.printful.file_library | File Library disabilitata - usando URL diretti
+2025-09-05 09:48:24 | ERROR    | src.providers.printful.api_client | ❌ Verifica connessione API fallita: Printful API Error 403: {'reason': 403, 'message': 'This endpoint requires any of the following scopes granted: stores_list/read!'}
+2025-09-05 09:48:24 | WARNING  | src.providers.printful.api_client | Session non chiusa correttamente - forced cleanup
+2025-09-05 09:48:24 | ERROR    | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x10b0762f0>
+2025-09-05 09:48:24 | ERROR    | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x10b0b2260>, 389195.621942875)])']
+connector: <aiohttp.connector.TCPConnector object at 0x10b075ff0>
+2025-09-05 09:54:04 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-05 09:54:04 | INFO     | src.providers.printful.file_library | File Library disabilitata - usando URL diretti
+2025-09-05 09:54:05 | ERROR    | src.providers.printful.api_client | ❌ Verifica connessione API fallita: Printful API Error 403: {'reason': 403, 'message': 'This endpoint requires any of the following scopes granted: stores_list/read!'}
+2025-09-05 09:54:05 | WARNING  | src.providers.printful.api_client | Session non chiusa correttamente - forced cleanup
+2025-09-05 09:54:05 | ERROR    | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x108c7d840>
+2025-09-05 09:54:05 | ERROR    | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x108cafb80>, 389536.95861625)])']
+connector: <aiohttp.connector.TCPConnector object at 0x108c7d510>
+2025-09-05 09:58:19 | INFO     | printful | 🔧 Logging configurato - Livello: INFO, File: logs/printful.log
+2025-09-05 09:58:19 | INFO     | src.providers.printful.file_library | File Library disabilitata - usando URL diretti
+2025-09-05 09:58:19 | INFO     | src.providers.printful.api_client | ✅ Connessione API Printful verificata
+2025-09-05 09:58:19 | INFO     | src.providers.printful.variant_resolver | 📁 Caricamento mapping variants locali...
+2025-09-05 09:58:19 | INFO     | src.providers.printful.variant_resolver | ✅ tshirt: 21 colori, 126 varianti
+2025-09-05 09:58:19 | INFO     | src.providers.printful.variant_resolver | ✅ hoodie: 10 colori, 76 varianti
+2025-09-05 09:58:19 | ERROR    | src.providers.printful.variant_resolver | ❌ Errore caricamento data/variants/hat.json: Expecting value: line 1 column 1 (char 0)
+2025-09-05 09:58:19 | INFO     | src.providers.printful.variant_resolver | 🎯 Mapping caricati: 2 tipi di prodotto

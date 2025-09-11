@@ -1,0 +1,12 @@
+{
+  "back_images": {
+    "light_colors": "lion_back_composed_for_light_colors.png",
+    "dark_colors": "lion_back_composed_for_dark_colors.png"
+  },
+  "dimensions": {
+    "width": 1800,
+    "height": 2400
+  },
+  "created_at": "2025-09-05",
+  "description": "Immagini back composte per prodotto Lion - contengono design + logo + testo"
+}

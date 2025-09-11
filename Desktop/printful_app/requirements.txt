@@ -1,0 +1,81 @@
+# Requirements per OnlyOne Printful App
+# Installa con: pip install -r requirements.txt
+
+# ============================================
+# CORE DEPENDENCIES - OBBLIGATORIE
+# ============================================
+
+# HTTP Client asincrono per API calls
+aiohttp>=3.9.0,<4.0.0
+
+# CLI framework per main.py e scripts
+click>=8.1.0,<9.0.0
+
+# Data manipulation e CSV processing
+pandas>=2.1.0,<3.0.0
+
+# Image processing (compatibilità con sistema esistente)
+Pillow>=10.0.0,<11.0.0
+
+# JSON schema validation
+jsonschema>=4.17.0,<5.0.0
+
+# Environment variables management
+python-dotenv>=1.0.0,<2.0.0
+
+# ============================================
+# OPTIONAL DEPENDENCIES - CONSIGLIATE
+# ============================================
+
+# System monitoring e memory usage
+psutil>=5.9.0,<6.0.0
+
+# Advanced HTTP client con retry built-in (backup per aiohttp)
+httpx>=0.25.0,<1.0.0
+
+# Faster JSON parsing
+orjson>=3.9.0,<4.0.0
+
+# Progress bars per CLI
+tqdm>=4.66.0,<5.0.0
+
+# Rich text and console formatting
+rich>=13.7.0,<14.0.0
+
+# ============================================
+# DEVELOPMENT DEPENDENCIES - OPZIONALI
+# ============================================
+
+# Testing framework
+pytest>=7.4.0,<8.0.0
+pytest-asyncio>=0.23.0,<1.0.0
+pytest-mock>=3.12.0,<4.0.0
+
+# Code formatting
+black>=23.12.0,<24.0.0
+
+# Linting
+flake8>=6.1.0,<7.0.0
+
+# Type checking
+mypy>=1.8.0,<2.0.0
+
+# Test coverage
+coverage>=7.4.0,<8.0.0
+
+# ============================================
+# COMPATIBILITY NOTES
+# ============================================
+
+# Python versioni supportate: 3.8+
+# Testato principalmente su Python 3.10, 3.11
+
+# Per installazione minima (solo core):
+# pip install aiohttp click pandas Pillow jsonschema python-dotenv
+
+# Per installazione completa:  
+# pip install -r requirements.txt
+
+# Per development:
+# pip install -r requirements.txt
+# pip install -e .

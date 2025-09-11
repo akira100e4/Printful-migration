@@ -1,0 +1,168 @@
+# pyproject.toml - Modern Python project configuration
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onlyone-printful-app"
+version = "1.0.0"
+description = "Sistema integrato per migrazione da Printify a Printful"
+authors = [
+    {name = "OnlyOne Team", email = "dev@onlyone.com"}
+]
+maintainers = [
+    {name = "OnlyOne Team", email = "dev@onlyone.com"}
+]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+
+keywords = ["printful", "printify", "ecommerce", "print-on-demand", "automation", "api"]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers", 
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10", 
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+# Core dependencies
+dependencies = [
+    "aiohttp>=3.9.0,<4.0.0",
+    "click>=8.1.0,<9.0.0",
+    "pandas>=2.1.0,<3.0.0", 
+    "Pillow>=10.0.0,<11.0.0",
+    "jsonschema>=4.17.0,<5.0.0",
+    "python-dotenv>=1.0.0,<2.0.0"
+]
+
+# Optional dependencies
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0,<8.0.0",
+    "pytest-asyncio>=0.23.0,<1.0.0",
+    "pytest-mock>=3.12.0,<4.0.0",
+    "black>=23.12.0,<24.0.0",
+    "flake8>=6.1.0,<7.0.0", 
+    "mypy>=1.8.0,<2.0.0",
+    "coverage>=7.4.0,<8.0.0"
+]
+
+optional = [
+    "psutil>=5.9.0,<6.0.0",
+    "httpx>=0.25.0,<1.0.0",
+    "orjson>=3.9.0,<4.0.0",
+    "tqdm>=4.66.0,<5.0.0",
+    "rich>=13.7.0,<14.0.0"
+]
+
+all = [
+    "onlyone-printful-app[dev,optional]"
+]
+
+[project.urls]
+Homepage = "https://github.com/onlyone/printful-app"
+Documentation = "https://docs.onlyone.com/printful-integration"
+Repository = "https://github.com/onlyone/printful-app.git"
+"Bug Tracker" = "https://github.com/onlyone/printful-app/issues"
+
+# CLI entry points
+[project.scripts]
+onlyone-printful = "src.main:main"
+printful-pilot = "scripts.pilot_create_product:main"
+printful-refresh = "scripts.refresh_catalog:main" 
+printful-migrate = "scripts.migrate_manifest:main"
+
+# Setuptools configuration
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.yml", "*.yaml", "*.txt", "*.md"]
+
+# Black configuration
+[tool.black]
+line-length = 88
+target-version = ["py38", "py39", "py310", "py311"]
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+# MyPy configuration  
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false  # Gradual typing
+ignore_missing_imports = true
+exclude = [
+    "build/",
+    "dist/",
+    "docs/",
+    "tests/"
+]
+
+# Pytest configuration
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q --strict-markers"
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+    "integration: marks tests as integration tests",
+    "unit: marks tests as unit tests"
+]
+
+# Coverage configuration
+[tool.coverage.run]
+source = ["src"]
+omit = [
+    "*/tests/*",
+    "*/test_*.py",
+    "*/__pycache__/*",
+    "*/migrations/*"
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if __name__ == .__main__.:"
+]
+
+# Isort configuration (import sorting)
+[tool.isort]
+profile = "black"
+multi_line_output = 3
+line_length = 88
+known_first_party = ["src"]
+known_third_party = ["aiohttp", "click", "pandas", "PIL"]
+
+# Flake8 configuration (via setup.cfg since flake8 doesn't support pyproject.toml yet)

@@ -1,0 +1,805 @@
+{
+  "status": 400,
+  "response": "{\"code\":400,\"result\":\"There can only be one file for each placement\",\"error\":{\"reason\":\"BadRequest\",\"message\":\"There can only be one file for each placement\",\"api_error_code\":\"OR-12\",\"error_url\":\"https://developers.printful.com/docs/#section/API-Errors/Orders-API\"}}",
+  "payload_sent": {
+    "sync_product": {
+      "external_id": "onlyone_lion",
+      "name": "Lion - OnlyOne",
+      "thumbnail": "https://akira100e4.github.io/onlyone-assets/lion.png"
+    },
+    "sync_variants": [
+      {
+        "external_id": "lion_white_tshirt_504",
+        "variant_id": 504,
+        "retail_price": "25.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_black.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_light_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_black_tshirt_505",
+        "variant_id": 505,
+        "retail_price": "25.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_charcoal_tshirt_510",
+        "variant_id": 510,
+        "retail_price": "25.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_navy_tshirt_527",
+        "variant_id": 527,
+        "retail_price": "25.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_red_tshirt_530",
+        "variant_id": 530,
+        "retail_price": "25.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_royal_tshirt_531",
+        "variant_id": 531,
+        "retail_price": "25.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_sport_grey_tshirt_534",
+        "variant_id": 534,
+        "retail_price": "25.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_irish_green_tshirt_523",
+        "variant_id": 523,
+        "retail_price": "25.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_white_sweatshirt_5427",
+        "variant_id": 5427,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_black.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_light_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_black_sweatshirt_5435",
+        "variant_id": 5435,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_charcoal_sweatshirt_16883",
+        "variant_id": 16883,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_navy_sweatshirt_5499",
+        "variant_id": 5499,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_red_sweatshirt_5443",
+        "variant_id": 5443,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_royal_sweatshirt_16871",
+        "variant_id": 16871,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_sport_grey_sweatshirt_5515",
+        "variant_id": 5515,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_sand_sweatshirt_16877",
+        "variant_id": 16877,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_black.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 300,
+              "height": 300,
+              "top": 300,
+              "left": 750
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_light_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_white_hoodie_5523",
+        "variant_id": 5523,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_black.png",
+            "position": {
+              "area_width": 2100,
+              "area_height": 2100,
+              "width": 350,
+              "height": 350,
+              "top": 350,
+              "left": 875
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_light_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_black_hoodie_5531",
+        "variant_id": 5531,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 2100,
+              "area_height": 2100,
+              "width": 350,
+              "height": 350,
+              "top": 350,
+              "left": 875
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_charcoal_hoodie_16860",
+        "variant_id": 16860,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 2100,
+              "area_height": 2100,
+              "width": 350,
+              "height": 350,
+              "top": 350,
+              "left": 875
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_navy_hoodie_5595",
+        "variant_id": 5595,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 2100,
+              "area_height": 2100,
+              "width": 350,
+              "height": 350,
+              "top": 350,
+              "left": 875
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_red_hoodie_5539",
+        "variant_id": 5539,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 2100,
+              "area_height": 2100,
+              "width": 350,
+              "height": 350,
+              "top": 350,
+              "left": 875
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_royal_hoodie_16851",
+        "variant_id": 16851,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 2100,
+              "area_height": 2100,
+              "width": 350,
+              "height": 350,
+              "top": 350,
+              "left": 875
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_sport_grey_hoodie_5611",
+        "variant_id": 5611,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_white.png",
+            "position": {
+              "area_width": 2100,
+              "area_height": 2100,
+              "width": 350,
+              "height": 350,
+              "top": 350,
+              "left": 875
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_dark_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      },
+      {
+        "external_id": "lion_ash_hoodie_20547",
+        "variant_id": 20547,
+        "retail_price": "35.00",
+        "files": [
+          {
+            "type": "default",
+            "placement": "front",
+            "url": "https://akira100e4.github.io/onlyone-assets/n1_black.png",
+            "position": {
+              "area_width": 2100,
+              "area_height": 2100,
+              "width": 350,
+              "height": 350,
+              "top": 350,
+              "left": 875
+            }
+          },
+          {
+            "type": "default",
+            "placement": "back",
+            "url": "https://akira100e4.github.io/onlyone-assets/lion_back_composed_for_light_colors.png",
+            "position": {
+              "area_width": 1800,
+              "area_height": 2400,
+              "width": 1800,
+              "height": 2400,
+              "top": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

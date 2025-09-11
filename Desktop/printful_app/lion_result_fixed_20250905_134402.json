@@ -1,0 +1,13 @@
+{
+  "code": 200,
+  "result": {
+    "id": 391782230,
+    "external_id": "onlyone_lion",
+    "name": "Lion - OnlyOne",
+    "variants": 24,
+    "synced": 24,
+    "thumbnail_url": "https://akira100e4.github.io/onlyone-assets/lion.png",
+    "is_ignored": false
+  },
+  "extra": []
+}
